@@ -34,7 +34,7 @@ def load_and_update_teachers(courses):
         except Exception as e:
             print(f"Warning: 讀取 {TEACHERS_FILE} 失敗: {e}", file=sys.stderr)
 
-    # 檢視當前課程，若發現有串聯、流動、阿斯坦加，自動追加標籤（保留既有標籤）
+    # 檢視當前課程，若發現有串聯、流動瑜珈、阿斯坦加、強力，自動追加標籤（保留既有標籤）
     for c in courses:
         t_raw = c.get('teacher', '').strip()
         cname = c.get('course_name', '')
@@ -50,7 +50,7 @@ def load_and_update_teachers(courses):
             tags_set = set(teachers_data[t].get('tags', []))
             if '串聯' in cname:
                 tags_set.add('串聯')
-            if '流動' in cname:
+            if '流動瑜珈' in cname:
                 tags_set.add('流動')
             if '阿斯坦加' in cname:
                 tags_set.add('阿斯坦加')
