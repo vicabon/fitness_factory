@@ -186,7 +186,10 @@
   },
   "Gracie W.": {
     "intensity": null,
-    "tags": []
+    "tags": [
+      "串聯",
+      "流動"
+    ]
   },
   "Hanji C.": {
     "intensity": null,
@@ -232,7 +235,8 @@
   "Ivy Chi": {
     "intensity": 4,
     "tags": [
-      "串聯"
+      "串聯",
+      "流動"
     ]
   },
   "Jack H.": {
@@ -262,7 +266,8 @@
   "Jeremy": {
     "intensity": 3,
     "tags": [
-      "串聯"
+      "串聯",
+      "流動"
     ]
   },
   "Jerry W.": {
@@ -293,7 +298,9 @@
   },
   "Julia L.": {
     "intensity": null,
-    "tags": []
+    "tags": [
+      "流動"
+    ]
   },
   "Julia林": {
     "intensity": null,
@@ -654,6 +661,7 @@
   "圈圈": {
     "intensity": null,
     "tags": [
+      "流動",
       "阿斯坦加"
     ]
   },
@@ -787,7 +795,8 @@
   "珮慈": {
     "intensity": null,
     "tags": [
-      "串聯"
+      "串聯",
+      "流動"
     ]
   },
   "瑋麟": {
@@ -891,7 +900,9 @@
   },
   "阿寶": {
     "intensity": null,
-    "tags": []
+    "tags": [
+      "流動"
+    ]
   },
   "阿沖": {
     "intensity": null,
@@ -990,6 +1001,14 @@
     "tags": []
   },
   "Henry C.": {
+    "intensity": null,
+    "tags": []
+  },
+  "Taylor L.": {
+    "intensity": null,
+    "tags": []
+  },
+  "Erica C.": {
     "intensity": null,
     "tags": []
   }
