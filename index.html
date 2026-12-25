@@ -247,7 +247,7 @@ tr.day-row.hidden{display:none}
       <div class="brow">
         <button class="btn bp" onclick="applyFilter()">&#128269; 套用</button>
         <button class="btn bs" onclick="resetFilter()">重置</button>
-        <span class="note">資料更新：2026-12-25 14:39</span>
+        <span class="note">資料更新：2026-12-25 14:58</span>
       </div>
     </div>
   </div>
@@ -708,7 +708,7 @@ function showStatus(type, msg) {
 buildCnameGrid();
 
 // 預設課程名稱：含「瑜珈」且排除指定課程
-const YOGA_EXCLUDE = new Set(['體適能瑜珈','瑜珈提斯']);
+const YOGA_EXCLUDE = new Set(['體適能瑜珈','瑜珈提斯','陰瑜珈']);
 document.querySelectorAll('#cnameGrid .chip').forEach(c => {
   const n = c.dataset.val;
   const on = n.includes('瑜珈') && !YOGA_EXCLUDE.has(n);
