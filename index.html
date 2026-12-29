@@ -708,7 +708,7 @@ function showStatus(type, msg) {
 buildCnameGrid();
 
 // 預設課程名稱：含「瑜珈」且排除指定課程
-const YOGA_EXCLUDE = new Set(['體適能瑜珈','瑜珈提斯','陰瑜珈']);
+const YOGA_EXCLUDE = new Set(['體適能瑜珈','瑜珈提斯']);
 document.querySelectorAll('#cnameGrid .chip').forEach(c => {
   const n = c.dataset.val;
   const on = n.includes('瑜珈') && !YOGA_EXCLUDE.has(n);
